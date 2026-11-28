@@ -26,6 +26,9 @@ let
       fi
     ''
   ];
+
+  # The overridden heroic in configuration.nix, which has gamescope and gamemode.
+  heroic = "/run/current-system/sw/bin/heroic";
 in
 {
   imports = [ inputs.moonshine.nixosModules.default ];
@@ -47,6 +50,20 @@ in
           ];
           steam_integration = true;
           pre_command = [ steamShutdownPreCommand ];
+        }
+        {
+          title = "Heroic";
+          command = [ heroic ];
+        }
+      ];
+      application_scanner = [
+        {
+          type = "heroic";
+          command = [
+            heroic
+            "--no-gui"
+            "heroic://launch?appName={app_name}&runner={runner}"
+          ];
         }
       ];
       # The Host check accepts only IPs, localhost, <hostname> and <hostname>.local.
