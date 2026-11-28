@@ -58,6 +58,16 @@ in
       ];
       application_scanner = [
         {
+          type = "steam";
+          library = "$HOME/.local/share/Steam";
+          command = [
+            "${pkgs.steam}/bin/steam"
+            "-bigpicture"
+            "steam://rungameid/{game_id}"
+          ];
+          pre_command = [ steamShutdownPreCommand ];
+        }
+        {
           type = "heroic";
           command = [
             heroic
