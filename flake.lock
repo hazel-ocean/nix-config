@@ -12,41 +12,15 @@
         ]
       },
       "locked": {
-        "lastModified": 1796148591,
-        "narHash": "sha256-Mq1B6ZPLos0TgHmcD0mL9COEhC4sqEWlmspBfQPgFbI=",
+        "lastModified": 1796167247,
+        "narHash": "sha256-TPXoMtGox5und5tBqOx45wX2/QNZJ7lzze9CbWyLOEQ=",
         "ref": "refs/heads/main",
-        "rev": "f4f327c70434fd187cb6f53cffcb2abe47865f83",
-        "revCount": 532,
+        "rev": "dd754aaecd41946356731600e443addaac749a03",
+        "revCount": 534,
         "type": "git",
         "url": "ssh://git@github.com/OneSignal/agent-skills"
       },
       "original": {
-        "type": "git",
-        "url": "ssh://git@github.com/OneSignal/agent-skills"
-      }
-    },
-    "agent-skills-sms": {
-      "inputs": {
-        "flake-utils": [
-          "onesignal-private",
-          "flake-utils"
-        ],
-        "nixpkgs": [
-          "onesignal-private",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1794596121,
-        "narHash": "sha256-NGAAnOYBWj6RsdjLnuKeZ7UDdW6p3OyYWyupbLyYtRg=",
-        "ref": "feat/sms-check-in",
-        "rev": "cf62944bb96e92de99cf13b27702ac3849b7660d",
-        "revCount": 478,
-        "type": "git",
-        "url": "ssh://git@github.com/OneSignal/agent-skills"
-      },
-      "original": {
-        "ref": "feat/sms-check-in",
         "type": "git",
         "url": "ssh://git@github.com/OneSignal/agent-skills"
       }
@@ -627,11 +601,11 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1796020869,
-        "narHash": "sha256-jUnXp3BS27F5TjsJ9xoY1wd+FWLFX8XU2AI+4c2gSBo=",
+        "lastModified": 1796052521,
+        "narHash": "sha256-bUJQB423DC26pCIu4+DcBunRJwoyz7GZxKD/k/NKUjg=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "7687e73ff4391c39d61e37f5628756e47bfb0cdf",
+        "rev": "19160084b0cc42000496021458929aa1b5c34f81",
         "type": "github"
       },
       "original": {
@@ -784,7 +758,6 @@
     "onesignal-private": {
       "inputs": {
         "agent-skills": "agent-skills",
-        "agent-skills-sms": "agent-skills-sms",
         "flake-utils": [
           "flake-utils"
         ],
@@ -794,11 +767,11 @@
         "sms-commons": "sms-commons"
       },
       "locked": {
-        "lastModified": 1796155913,
-        "narHash": "sha256-o5ITKpo9hgpb6uxZTBh2omTZhbBaXevw4nXGarb0ycw=",
+        "lastModified": 1796167311,
+        "narHash": "sha256-YfQILlLCUWKwpjT2eVRglCYgnu4dx44kgrQeMvOya08=",
         "ref": "refs/heads/main",
-        "rev": "e66ce2abe35e71329daa1ad84465b0c1d8bff2c8",
-        "revCount": 37,
+        "rev": "f979cdc4b58df590c3c8f22f3335fb6685d6433a",
+        "revCount": 40,
         "type": "git",
         "url": "ssh://git@github.com/hazel-ocean/onesignal"
       },
@@ -988,16 +961,15 @@
     },
     "sms-commons": {
       "locked": {
-        "lastModified": 1795206046,
-        "narHash": "sha256-Ywe+ajN+wcV11NliCo3GEXGW+SU8p5A1PGvR0f1lJiY=",
-        "ref": "add-os-nushell-commands",
-        "rev": "5a770638950bd37b93e24c175a18f9f8af9c24cc",
+        "lastModified": 1796156244,
+        "narHash": "sha256-XOAn32Sn2siVivAuc70BpogLyC6N+Szl2a546cfy/90=",
+        "ref": "refs/heads/main",
+        "rev": "987447d63bad23e89c9d5c951a14293528942d11",
         "revCount": 8,
         "type": "git",
         "url": "ssh://git@github.com/OneSignal/sms-commons"
       },
       "original": {
-        "ref": "add-os-nushell-commands",
         "type": "git",
         "url": "ssh://git@github.com/OneSignal/sms-commons"
       }
