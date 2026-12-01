@@ -155,25 +155,25 @@ let
       prefix = true;
     }
     {
-      name = "nuenv";
-      src = ./overlays/nuenv;
+      name = "autoload";
+      src = ./overlays/autoload;
       enable = true;
-      # The commands already start with `nuenv`.
+      # The commands already start with `autoload`.
       prefix = false;
       extraConfig = ''
         $env.config.hooks.pre_prompt = (
           $env.config.hooks.pre_prompt?
           | default []
-          | append (nuenv hooks).pre_prompt
+          | append (autoload hooks).pre_prompt
         )
         $env.config.hooks.env_change.PWD = (
           $env.config.hooks.env_change.PWD?
           | default []
-          | append (nuenv hooks).pwd
+          | append (autoload hooks).pwd
         )
-        $env.config.hooks.env_change.NUENV_TICK = (nuenv hooks).tick
+        $env.config.hooks.env_change.AUTOLOAD_TICK = (autoload hooks).tick
         # Set at startup, so the tick hook fires on the first prompt.
-        $env.NUENV_TICK = 0
+        $env.AUTOLOAD_TICK = 0
       '';
     }
     {
