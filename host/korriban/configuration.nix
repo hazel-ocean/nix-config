@@ -23,6 +23,9 @@
 
   # Use latest kernel.
   boot.kernelPackages = pkgs.linuxPackages_latest;
+  # 0x400 (DC_FRL_MASK) turns on HDMI 2.1 FRL, off by default before 7.4.
+  # The mask replaces the default 0x2 (multi-monitor mclk switch); keep it.
+  boot.kernelParams = [ "amdgpu.dcfeaturemask=0x402" ];
 
   # Firmware
   services.fwupd.enable = true; # Rescue with `system76-firmware-cli schedule --proprietary`
