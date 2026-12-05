@@ -47,12 +47,11 @@
   hardware.graphics = {
     enable = true;
     extraPackages = with pkgs; [
-      mesa
       vulkan-loader
       vulkan-validation-layers
       vulkan-tools
 
-      libva-vdpau-driver
+      # Mesa has no VDPAU driver; this serves VDPAU over VA-API.
       libvdpau-va-gl
       libva-utils
 
@@ -64,12 +63,10 @@
 
     enable32Bit = true;
     extraPackages32 = with pkgs.pkgsi686Linux; [
-      mesa
       vulkan-loader
       vulkan-validation-layers
       vulkan-tools
 
-      libva-vdpau-driver
       libvdpau-va-gl
       libva-utils
     ];
