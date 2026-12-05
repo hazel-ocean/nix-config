@@ -227,7 +227,6 @@
   programs.gamescope = {
     enable = true;
     args = [
-      "--rt"
       "--fullscreen"
       "-W"
       "3840"
