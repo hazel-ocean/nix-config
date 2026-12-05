@@ -332,7 +332,7 @@
     pciutils
     libva-utils
     radeontop
-    nvtopPackages.amd
+    nvtop
 
     tailscale
     shairport-sync
