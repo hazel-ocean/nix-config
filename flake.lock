@@ -711,11 +711,11 @@
     },
     "nu-autoload": {
       "locked": {
-        "lastModified": 1796777366,
-        "narHash": "sha256-EcP3HEZbgaaGYikbTXRr0jm1VI7t2hqoUwZJ9rlEpSI=",
+        "lastModified": 1796779210,
+        "narHash": "sha256-fBHbJP6+waHCUDi3ivBQPFMQDfMSYDPeKjMhFBWokso=",
         "owner": "hazel-ocean",
         "repo": "nu-autoload",
-        "rev": "db51527480395e0c8ed1dfa2b066bdf7db7d846e",
+        "rev": "60a74c4bf9c0d0adc8c834a4260d137bd218363e",
         "type": "github"
       },
       "original": {
