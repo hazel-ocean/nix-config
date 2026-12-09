@@ -12,11 +12,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796167247,
-        "narHash": "sha256-TPXoMtGox5und5tBqOx45wX2/QNZJ7lzze9CbWyLOEQ=",
+        "lastModified": 1796334124,
+        "narHash": "sha256-EbMP4X+WItCRdfZRj+linEcf1gHnw3dSBDTERWuklnc=",
         "ref": "refs/heads/main",
-        "rev": "dd754aaecd41946356731600e443addaac749a03",
-        "revCount": 534,
+        "rev": "116342e51a789a5d32c15457e90544599a123799",
+        "revCount": 540,
         "type": "git",
         "url": "ssh://git@github.com/OneSignal/agent-skills"
       },
@@ -709,6 +709,21 @@
         "type": "github"
       }
     },
+    "nu-autoload": {
+      "locked": {
+        "lastModified": 1796777366,
+        "narHash": "sha256-EcP3HEZbgaaGYikbTXRr0jm1VI7t2hqoUwZJ9rlEpSI=",
+        "owner": "hazel-ocean",
+        "repo": "nu-autoload",
+        "rev": "db51527480395e0c8ed1dfa2b066bdf7db7d846e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hazel-ocean",
+        "repo": "nu-autoload",
+        "type": "github"
+      }
+    },
     "nu-scripts": {
       "flake": false,
       "locked": {
@@ -767,11 +782,11 @@
         "sms-commons": "sms-commons"
       },
       "locked": {
-        "lastModified": 1796167311,
-        "narHash": "sha256-YfQILlLCUWKwpjT2eVRglCYgnu4dx44kgrQeMvOya08=",
+        "lastModified": 1796777105,
+        "narHash": "sha256-OEbq0VQNEt1tv1YUo7H1SZD9UOSXv6kal5PIU84qGJc=",
         "ref": "refs/heads/main",
-        "rev": "f979cdc4b58df590c3c8f22f3335fb6685d6433a",
-        "revCount": 40,
+        "rev": "da5aab8ee5aa58823ff3180a44ff069a43965055",
+        "revCount": 41,
         "type": "git",
         "url": "ssh://git@github.com/hazel-ocean/onesignal"
       },
@@ -890,6 +905,7 @@
         "nixos-stable": "nixos-stable",
         "nixos-unstable": "nixos-unstable",
         "nixpkgs-unstable": "nixpkgs-unstable",
+        "nu-autoload": "nu-autoload",
         "nu-scripts": "nu-scripts",
         "obsidian-plugins": "obsidian-plugins",
         "onesignal-private": "onesignal-private",

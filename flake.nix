@@ -25,6 +25,7 @@
       url = "github:nushell/nu_scripts";
       flake = false;
     };
+    nu-autoload.url = "github:hazel-ocean/nu-autoload";
     clawd-back = {
       url = "github:hazel-ocean/clawd-back?ref=feat/home-manager-module";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
@@ -133,7 +134,10 @@
                 useGlobalPkgs = true;
                 useUserPackages = true;
                 backupFileExtension = "backup";
-                sharedModules = [ inputs.clawd-back.homeManagerModules.default ];
+                sharedModules = [
+                  inputs.clawd-back.homeManagerModules.default
+                  inputs.nu-autoload.homeModules.default
+                ];
                 users.${username} = import ./home/desktop-user.nix {
                   inherit
                     hostname
@@ -188,6 +192,7 @@
                 useGlobalPkgs = true;
                 useUserPackages = true;
                 backupFileExtension = "backup";
+                sharedModules = [ inputs.nu-autoload.homeModules.default ];
                 users.${username} = import ./home/desktop-user.nix {
                   inherit
                     hostname

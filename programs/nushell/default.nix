@@ -155,28 +155,6 @@ let
       prefix = true;
     }
     {
-      name = "autoload";
-      src = ./overlays/autoload;
-      enable = true;
-      # The commands already start with `autoload`.
-      prefix = false;
-      extraConfig = ''
-        $env.config.hooks.pre_prompt = (
-          $env.config.hooks.pre_prompt?
-          | default []
-          | append (autoload hooks).pre_prompt
-        )
-        $env.config.hooks.env_change.PWD = (
-          $env.config.hooks.env_change.PWD?
-          | default []
-          | append (autoload hooks).pwd
-        )
-        $env.config.hooks.env_change.AUTOLOAD_TICK = (autoload hooks).tick
-        # Set at startup, so the tick hook fires on the first prompt.
-        $env.AUTOLOAD_TICK = 0
-      '';
-    }
-    {
       name = "time-machine";
       src = ./overlays/time-machine;
       enable = isDarwin;
@@ -428,6 +406,8 @@ in
   };
 
   config = {
+    programs.nu-autoload.enable = true;
+
     programs.nushell = {
       enable = true;
       package = nushell;
