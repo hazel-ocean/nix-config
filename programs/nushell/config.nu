@@ -109,7 +109,7 @@ def zd [] {
   # `workspace list` paints session names, so strip the colour before matching.
   workspace list
   | where ($it.zellij | default "" | ansi strip) in $names
-  | where ($it.workspace | ansi strip) != "(orphan)"
+  | where kind != "orphan"
   | print-workspace-sessions "Workspace sessions in the selection:"
   for session in $chosen {
     ^zellij delete-session --force -- $session.name
@@ -152,7 +152,7 @@ def zda [] {
     }
   }
   workspace list
-  | where state == "exited" and ($it.workspace | ansi strip) != "(orphan)"
+  | where state == "exited" and kind != "orphan"
   | print-workspace-sessions "Workspace sessions to be deleted:"
   ^zellij delete-all-sessions
 }
