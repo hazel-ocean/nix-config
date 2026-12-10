@@ -26,6 +26,7 @@ final: prev: {
       (builtins.filter (p: !(builtins.elem (p.pname or null) [ "libplacebo" "ffmpeg" ])) old.buildInputs)
       ++ [
         prev.apple-sdk_15 # master needs simd_make_half* (SDK 15+)
+        prev.expat # moonlight-common-c.pro asks pkg-config for expat
         final.libplacebo-latest
         # master needs av_vk_get_optional_device_extensions (lavu 60.20+),
         # which nixpkgs's ffmpeg only builds with Vulkan support enabled.
