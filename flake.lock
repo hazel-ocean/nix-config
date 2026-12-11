@@ -782,11 +782,11 @@
         "sms-commons": "sms-commons"
       },
       "locked": {
-        "lastModified": 1796868430,
-        "narHash": "sha256-cXAjMzTtyYuE06L4WBE7C+2Fhlg+gWDgQ2JkdStwwKk=",
+        "lastModified": 1797017023,
+        "narHash": "sha256-+WfIz51xQEHSenKzvnEf+BfTMSiARUgH7P9Yd/biRWM=",
         "ref": "refs/heads/main",
-        "rev": "8d7fe26ab8cad682bf24ba5ffafed728ef23e58d",
-        "revCount": 43,
+        "rev": "88175e928a4be157ecad5c7e85b5ac8be7f3bab4",
+        "revCount": 44,
         "type": "git",
         "url": "ssh://git@github.com/hazel-ocean/onesignal"
       },
