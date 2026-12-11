@@ -18,6 +18,12 @@
     # mcp-nixos # TODO: use flake from github repo
   ];
 
+  # ruby@3.4 is keg-only, so Homebrew does not link it into /opt/homebrew/bin.
+  home.sessionPath = [
+    "/opt/homebrew/opt/ruby@3.4/bin"
+    "/opt/homebrew/lib/ruby/gems/3.4.0/bin"
+  ];
+
   programs.claude-code.enable = true;
   local.claude.persona = "girlboss";
 

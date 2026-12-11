@@ -78,7 +78,7 @@ in
       "postgresql@15"
       "protobuf"
       "readline"
-      "ruby"
+      "ruby@3.4"
       "shellcheck"
       "zsh"
     ];
