@@ -78,6 +78,7 @@ in
       "postgresql@15"
       "protobuf"
       "readline"
+      "ruby"
       "shellcheck"
       "zsh"
     ];
@@ -118,12 +119,12 @@ in
 
   environment.systemPackages = with pkgs; [
     duti
+    kubectl
+    kubectx
     ncurses
     nushell
-    zsh
-
-    # From overlays
     tuios
+    zsh
 
     # OneSignal
     (google-cloud-sdk.withExtraComponents (
@@ -132,8 +133,6 @@ in
         gke-gcloud-auth-plugin
       ]
     ))
-    kubectl
-    kubectx
 
     # Apple Shortcuts
     # - "Set the default browser"
