@@ -349,6 +349,27 @@
         "type": "github"
       }
     },
+    "lan-mouse": {
+      "inputs": {
+        "nixpkgs": [
+          "nixos-unstable"
+        ],
+        "rust-overlay": "rust-overlay_2"
+      },
+      "locked": {
+        "lastModified": 1797239822,
+        "narHash": "sha256-ASoPfU7pho5bpO7LkjufnDqVVlgGpt3gqdza5rtp/Hk=",
+        "owner": "feschber",
+        "repo": "lan-mouse",
+        "rev": "4819d8796f7b7b7dcb92dc9085c32e0d867bf7bb",
+        "type": "github"
+      },
+      "original": {
+        "owner": "feschber",
+        "repo": "lan-mouse",
+        "type": "github"
+      }
+    },
     "libplacebo-src": {
       "flake": false,
       "locked": {
@@ -871,7 +892,7 @@
         "gitignore": "gitignore",
         "nixpkgs": "nixpkgs_7",
         "pre-commit-hooks": "pre-commit-hooks",
-        "rust-overlay": "rust-overlay_2",
+        "rust-overlay": "rust-overlay_3",
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
@@ -896,6 +917,7 @@
         "helix": "helix",
         "home-manager-master": "home-manager-master",
         "home-manager-nixos-unstable": "home-manager-nixos-unstable",
+        "lan-mouse": "lan-mouse",
         "libplacebo-src": "libplacebo-src",
         "mcp-servers": "mcp-servers",
         "moonlight-qt-src": "moonlight-qt-src",
@@ -935,6 +957,27 @@
       }
     },
     "rust-overlay_2": {
+      "inputs": {
+        "nixpkgs": [
+          "lan-mouse",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796037704,
+        "narHash": "sha256-RPXxaeH+QYru3gHcECgrhECLiFpFBjnzrg+/bXbpNQQ=",
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "rev": "b444040d9bdb292abbd223922d24d57f7ee8b7cd",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "type": "github"
+      }
+    },
+    "rust-overlay_3": {
       "inputs": {
         "nixpkgs": [
           "room",

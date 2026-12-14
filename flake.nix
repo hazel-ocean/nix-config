@@ -50,6 +50,12 @@
       url = "github:wimpysworld/sidra";
       inputs.nixpkgs.follows = "nixos-unstable";
     };
+    # Upstream main, for macOS natural scrolling (feschber/lan-mouse#498). Both
+    # peers need it, since it changes the sign a macOS sender puts on the wire.
+    lan-mouse = {
+      url = "github:feschber/lan-mouse";
+      inputs.nixpkgs.follows = "nixos-unstable";
+    };
     moonlight-qt-src = {
       url = "git+https://github.com/moonlight-stream/moonlight-qt.git?ref=master&submodules=1";
       flake = false;
@@ -89,6 +95,7 @@
           nu-scripts = inputs.nu-scripts;
           clawd-back = inputs.clawd-back.packages.${prev.stdenv.hostPlatform.system}.default;
           sidra = inputs.sidra.packages.${prev.stdenv.hostPlatform.system}.default;
+          lan-mouse = inputs.lan-mouse.packages.${prev.stdenv.hostPlatform.system}.default;
         })
         mcp-servers.overlays.default
         obsidian-plugins.overlays.default
