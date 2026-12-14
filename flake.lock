@@ -1005,16 +1005,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1797269790,
-        "narHash": "sha256-+NbQiQSAhbCox5E6eQAeiLds1Bh/U0L/7BZIcwJyEIM=",
+        "lastModified": 1796232190,
+        "narHash": "sha256-nZwY7JGhs+uxnP6YtYo18pkQWedhHZdrloKAebjUr6Y=",
         "owner": "wimpysworld",
         "repo": "sidra",
-        "rev": "ad6d387781f7103be80f34e8536c1911d3989779",
+        "rev": "9f56d7479b3641219a3becca68e0440be66f93f9",
         "type": "github"
       },
       "original": {
         "owner": "wimpysworld",
         "repo": "sidra",
+        "rev": "9f56d7479b3641219a3becca68e0440be66f93f9",
         "type": "github"
       }
     },

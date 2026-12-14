@@ -46,8 +46,10 @@
       url = "github:niri-wm/niri";
       inputs.nixpkgs.follows = "nixos-unstable";
     };
+    # Upstream tags a release before CI commits its hashes, so a tag never builds.
+    # Pin the "update hashes" commit of the latest release.
     sidra = {
-      url = "github:wimpysworld/sidra";
+      url = "github:wimpysworld/sidra/9f56d7479b3641219a3becca68e0440be66f93f9";
       inputs.nixpkgs.follows = "nixos-unstable";
     };
     # Upstream main, for macOS natural scrolling (feschber/lan-mouse#498). Both
