@@ -60,6 +60,8 @@ in
     brews = [
       "mas" # Required for `masApps` above
 
+      "beads"
+
       # OneSignal Repos
       "coreutils"
       "docker"

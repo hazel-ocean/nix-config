@@ -26,6 +26,7 @@
 
   programs.claude-code.enable = true;
   local.claude.persona = "girlboss";
+  local.claude.beadsFromHomebrew = true;
 
   # pueued daemon (launchd agent) backing the nushell `task` overlay.
   services.pueue.enable = true;

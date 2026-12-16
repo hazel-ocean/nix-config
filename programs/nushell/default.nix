@@ -198,7 +198,9 @@ let
     {
       name = "td";
       src = ./overlays/beads;
-      enable = lib.elem pkgs.beads config.home.packages;
+      enable =
+        config.local.claude.beadsFromHomebrew
+        || lib.elem pkgs.beads config.home.packages;
       prefix = true;
       aliases.bj = "td bd";
       extraEnv = ''

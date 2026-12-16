@@ -134,6 +134,12 @@ in
       description = "Markdown appended to the agent context, in order.";
     };
 
+    beadsFromHomebrew = lib.mkOption {
+      type = lib.types.bool;
+      default = false;
+      description = "Leave `bd` to Homebrew instead of installing pkgs.beads.";
+    };
+
     extraSettings = lib.mkOption {
       type = lib.types.attrs;
       default = { };
@@ -162,7 +168,7 @@ in
       outputStyles = personas;
     };
 
-    home.packages = [ pkgs.beads ];
+    home.packages = lib.optional (!cfg.beadsFromHomebrew) pkgs.beads;
     # Opts into the `{schema_version, data}` JSON shape before bd makes it the default.
     home.sessionVariables.BD_JSON_ENVELOPE = "1";
 
