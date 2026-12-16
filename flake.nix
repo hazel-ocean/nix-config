@@ -19,6 +19,7 @@
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
     helix.url = "github:helix-editor/helix";
+    mitos.url = "github:mitos-editor/mitos";
     mcp-servers.url = "path:./packages/mcp-servers";
     obsidian-plugins.url = "path:./packages/obsidian-plugins";
     nu-scripts = {
@@ -94,6 +95,7 @@
             # upstream: none filed; drop when the lua-format-string grammar builds.
             includeGrammarIf = grammar: grammar.name != "lua-format-string";
           };
+          mitos = inputs.mitos.packages.${prev.stdenv.hostPlatform.system}.default;
           nu-scripts = inputs.nu-scripts;
           clawd-back = inputs.clawd-back.packages.${prev.stdenv.hostPlatform.system}.default;
           sidra = inputs.sidra.packages.${prev.stdenv.hostPlatform.system}.default;

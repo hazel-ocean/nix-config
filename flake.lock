@@ -439,6 +439,24 @@
         "type": "github"
       }
     },
+    "mitos": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_7"
+      },
+      "locked": {
+        "lastModified": 1797369612,
+        "narHash": "sha256-4D/0QIZ3WcznlPClJDXn0xrIbxMyHS/WtsUE/yfdyUw=",
+        "owner": "mitos-editor",
+        "repo": "mitos",
+        "rev": "275ad505b58765a563e3be526eb98048b47d648c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "mitos-editor",
+        "repo": "mitos",
+        "type": "github"
+      }
+    },
     "moonlight-qt-src": {
       "flake": false,
       "locked": {
@@ -716,6 +734,22 @@
     },
     "nixpkgs_7": {
       "locked": {
+        "lastModified": 1790185690,
+        "narHash": "sha256-xJ+X4hBtOcAFGBOe5nAMyMUeF9foJBmIOu3NjBqBycU=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "4975466d324710c576dc11ad614684e6bd8cad8e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_8": {
+      "locked": {
         "lastModified": 1741010256,
         "narHash": "sha256-WZNlK/KX7Sni0RyqLSqLPbK8k08Kq7H7RijPJbq9KHM=",
         "owner": "NixOS",
@@ -890,7 +924,7 @@
       "inputs": {
         "flake-utils": "flake-utils_3",
         "gitignore": "gitignore",
-        "nixpkgs": "nixpkgs_7",
+        "nixpkgs": "nixpkgs_8",
         "pre-commit-hooks": "pre-commit-hooks",
         "rust-overlay": "rust-overlay_3",
         "treefmt-nix": "treefmt-nix"
@@ -920,6 +954,7 @@
         "lan-mouse": "lan-mouse",
         "libplacebo-src": "libplacebo-src",
         "mcp-servers": "mcp-servers",
+        "mitos": "mitos",
         "moonlight-qt-src": "moonlight-qt-src",
         "moonshine": "moonshine",
         "niri": "niri",

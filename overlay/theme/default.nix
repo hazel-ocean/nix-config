@@ -43,6 +43,22 @@ let
     nord.dark = "nord";
   };
 
+  # Mitos bundles neither `starlight` nor `base16_parent`.
+  mitos-themes = helix-themes // rec {
+    standard = helix-themes.standard // {
+      dark = "_catppuccin_mocha";
+      black = standard.dark;
+    };
+    high-contrast = helix-themes.high-contrast // {
+      dark = "_catppuccin_mocha";
+      black = high-contrast.dark;
+    };
+    monalisa = {
+      dark = "base16_default_dark";
+      black = monalisa.dark;
+    };
+  };
+
   zellij-themes = rec {
     standard.light = "catppuccin-latte-custom";
     standard.dark = "one-half-dark-custom";
@@ -180,6 +196,11 @@ let
         dark = selectTheme "helix" helix-themes name "dark";
         light = selectTheme "helix" helix-themes name "light";
         fallback = opt.helix or (selectTheme "helix" helix-themes name variant);
+      };
+      mitos = {
+        dark = selectTheme "mitos" mitos-themes name "dark";
+        light = selectTheme "mitos" mitos-themes name "light";
+        fallback = opt.mitos or (selectTheme "mitos" mitos-themes name variant);
       };
       # Zellij resolves polarity at runtime via theme_dark/theme_light, so both
       # must map.

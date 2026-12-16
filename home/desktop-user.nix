@@ -15,6 +15,7 @@
     ../programs/starship.nix
     ../programs/git
     ../programs/helix
+    ../programs/mitos
     ../programs/zellij
     ../programs/wezterm
   ];
