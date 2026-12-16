@@ -65,6 +65,7 @@ with pkgs;
         log = "riff";
       };
 
+      diff.algorithm = "histogram";
       diff.tool = "difftastic";
       difftool.prompt = false;
       "difftool \"difftastic\"".cmd = ''difft "$LOCAL" "$REMOTE"'';
