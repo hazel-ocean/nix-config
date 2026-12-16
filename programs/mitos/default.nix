@@ -51,7 +51,9 @@ let
       };
     };
 
-    inherit (shared) keys;
+    keys = lib.recursiveUpdate shared.keys {
+      normal.space.f = "file_picker_in_current_working_directory";
+    };
   };
 in
 {
