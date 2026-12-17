@@ -82,6 +82,11 @@ in
         enable = true;
         operatingChannelWidth = "80";
       };
+      # 320 MHz needs 6 GHz, which the US domain on this phy does not list.
+      wifi7 = {
+        enable = true;
+        operatingChannelWidth = "80";
+      };
       # The module default HT40 lacks the +/- hostapd parses for a secondary
       # channel. 149 pairs upward with 153.
       wifi4.capabilities = [
@@ -94,6 +99,7 @@ in
       settings = {
         vht_oper_centr_freq_seg0_idx = 155;
         he_oper_centr_freq_seg0_idx = 155;
+        eht_oper_centr_freq_seg0_idx = 155;
       };
       networks.${wlan} = {
         ssid = "korriban";
