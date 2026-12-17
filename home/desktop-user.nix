@@ -46,7 +46,12 @@
     # ~/.ssh/id_ed25519, copying the fresh pubkey back into the repo. No-op
     # when the key already exists, so a committed pubkey is never clobbered.
     activation.ensureSshKey = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
-      export PATH="${lib.makeBinPath [ pkgs.openssh pkgs.coreutils ]}:$PATH"
+      export PATH="${
+        lib.makeBinPath [
+          pkgs.openssh
+          pkgs.coreutils
+        ]
+      }:$PATH"
       run ${pkgs.nushell}/bin/nu ${./scripts/ensure-ssh-key.nu} \
         --home ${homeDirectory} \
         --user ${username} \
