@@ -129,6 +129,7 @@ in
     zsh
 
     # OneSignal
+    circleci-cli
     (google-cloud-sdk.withExtraComponents (
       with google-cloud-sdk.components;
       [
