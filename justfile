@@ -29,7 +29,7 @@ dev *recipe:
 
 # Update flake.lock
 update:
-    nix flake update
+    @with-env { NIX_CONFIG: $"access-tokens = github.com=(gh auth token | str trim)" } { nix flake update }
 
 # Download and start a NixOS builder container
 darwin-builder:
