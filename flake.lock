@@ -12,11 +12,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797606574,
-        "narHash": "sha256-Q7NdKiaN3Fw+h+rPRWoieu74n5730U/GBLEMIg13Y6s=",
+        "lastModified": 1797883670,
+        "narHash": "sha256-4zBS/pONhyucTpVdbqYjfKUwuK0VBIZJxTrfNdqBntM=",
         "ref": "refs/heads/main",
-        "rev": "e9fe39332282e917159859cf22d2085a3d2baaf2",
-        "revCount": 554,
+        "rev": "ae47b5589e9d77155d8bc88de4e3a0e8539e8ef8",
+        "revCount": 556,
         "type": "git",
         "url": "ssh://git@github.com/OneSignal/agent-skills"
       },
@@ -314,11 +314,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797414674,
-        "narHash": "sha256-thQ5ByiHf5zinfMJowaRq2KdJ9BIi/bqYUQ6l2/ZwkY=",
+        "lastModified": 1797895189,
+        "narHash": "sha256-2V/4Rjnoj03zHPd8u4Y1iREXmCli9cF/SktcbP6Ge4I=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "e101d9a9c6366e12006d2e540d8491b6396fe568",
+        "rev": "85679df5b9599b65f9585b2cd0a763839bc3b5e5",
         "type": "github"
       },
       "original": {
@@ -335,11 +335,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797414674,
-        "narHash": "sha256-thQ5ByiHf5zinfMJowaRq2KdJ9BIi/bqYUQ6l2/ZwkY=",
+        "lastModified": 1797895189,
+        "narHash": "sha256-2V/4Rjnoj03zHPd8u4Y1iREXmCli9cF/SktcbP6Ge4I=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "e101d9a9c6366e12006d2e540d8491b6396fe568",
+        "rev": "85679df5b9599b65f9585b2cd0a763839bc3b5e5",
         "type": "github"
       },
       "original": {
@@ -357,11 +357,11 @@
         "rust-overlay": "rust-overlay_2"
       },
       "locked": {
-        "lastModified": 1797239822,
-        "narHash": "sha256-ASoPfU7pho5bpO7LkjufnDqVVlgGpt3gqdza5rtp/Hk=",
+        "lastModified": 1797894356,
+        "narHash": "sha256-XczH5Xiz3Lfeq7HRBQEwlbdeyOSdjeTHlNgn6s7Q8XA=",
         "owner": "feschber",
         "repo": "lan-mouse",
-        "rev": "4819d8796f7b7b7dcb92dc9085c32e0d867bf7bb",
+        "rev": "898861e5e19555a960b3482aaada80d8caebb181",
         "type": "github"
       },
       "original": {
@@ -444,11 +444,11 @@
         "nixpkgs": "nixpkgs_7"
       },
       "locked": {
-        "lastModified": 1797369612,
-        "narHash": "sha256-4D/0QIZ3WcznlPClJDXn0xrIbxMyHS/WtsUE/yfdyUw=",
+        "lastModified": 1797894190,
+        "narHash": "sha256-oYoO6oT3BJgURBYgDYU8L38RRsevor3Vwxi3PNKQg0k=",
         "owner": "mitos-editor",
         "repo": "mitos",
-        "rev": "275ad505b58765a563e3be526eb98048b47d648c",
+        "rev": "803c50fb42224239fe9dede31c3eda879ae9635c",
         "type": "github"
       },
       "original": {
@@ -460,11 +460,11 @@
     "moonlight-qt-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797387036,
-        "narHash": "sha256-rOGvQ4B4lJ51YH6FLLOc7NEXQ/5ee1DMb4aZaD6ZRU0=",
+        "lastModified": 1797894214,
+        "narHash": "sha256-/83Jesm+loKOO+UweVOEecGuipxtf4jZkUlcsA9uUn8=",
         "ref": "master",
-        "rev": "460d52ddeaa6380ec4efc86b9480407d69e53c97",
-        "revCount": 3504,
+        "rev": "14fddddf941c897bfb0e54e1449406da93e1a85b",
+        "revCount": 3638,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/moonlight-stream/moonlight-qt.git"
@@ -484,11 +484,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796770890,
-        "narHash": "sha256-QjnVvEIMPRwjPH5Jvd/cBfGQd2063KnobI4AS/a7deM=",
+        "lastModified": 1797809142,
+        "narHash": "sha256-1qXtwCd6BkiSOZYLHxUYGWTEuni9syoCgXMeLXfCgKM=",
         "owner": "hgaiser",
         "repo": "moonshine",
-        "rev": "f803a216eb7625bc10f6a72c656b826be37d0a85",
+        "rev": "345afe72e906417cf70a6838b5b37c7c8a6e4e0d",
         "type": "github"
       },
       "original": {
@@ -504,11 +504,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797062839,
-        "narHash": "sha256-HBdZ+IRbdb74XDYTrJYAf0iVL8wj6y48eXt6D/otzes=",
+        "lastModified": 1797865145,
+        "narHash": "sha256-BilYVImDwKlDN0AtHnHbVMkyqgbW2Zzz45amhriWzV8=",
         "owner": "niri-wm",
         "repo": "niri",
-        "rev": "87b894424e1e190517690de099542679a0eddb97",
+        "rev": "e94de1414e75f4940aa8b2faf99573c44081efd7",
         "type": "github"
       },
       "original": {
@@ -546,11 +546,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797468427,
-        "narHash": "sha256-HVb6hf9ZKZqFM4t+FsRSGw7o5kDUiDBu3b0m8f62pRc=",
+        "lastModified": 1797826184,
+        "narHash": "sha256-F3Q/AtsAfCZYh64tM68Z9QYr+jjX+nSj7g2GjlFd0eo=",
         "owner": "lnl7",
         "repo": "nix-darwin",
-        "rev": "6243c96409db44b509eb82bd0fefb04944c30bea",
+        "rev": "b5cf18e386c429d26c9e53d47b03da68cf2121a0",
         "type": "github"
       },
       "original": {
@@ -562,11 +562,11 @@
     },
     "nixos-stable": {
       "locked": {
-        "lastModified": 1797294582,
-        "narHash": "sha256-wh8Pnx5zmTkWtD1m51O4MbTtpV55y61KSLTyb7VQNjc=",
+        "lastModified": 1797783218,
+        "narHash": "sha256-H5FnbjfEJTvkQucHt5CnEaFY4FJnNf8LvGdkVTjKRNI=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "30b364446a7aa3aeffd1995c318a599063e6d541",
+        "rev": "9412c2842aee838d1bcee360844529da829c1c21",
         "type": "github"
       },
       "original": {
@@ -578,11 +578,11 @@
     },
     "nixos-unstable": {
       "locked": {
-        "lastModified": 1797333387,
-        "narHash": "sha256-9v7b6pvlx1WyNgmmyRbquy/NZUev21epOQBK3x6jFUM=",
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
         "type": "github"
       },
       "original": {
@@ -640,11 +640,11 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1797314405,
-        "narHash": "sha256-2VVwU8LVi3pCaTKz7EF8w75z/H5ATOS0bn8xeiRgv70=",
+        "lastModified": 1797493581,
+        "narHash": "sha256-HMxPvn+E8xe2pPmMSAfY5wTMsLiTMo8adcwFCTZ0T9A=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "082643466abda56ec087bdb1279e1e1777d9c5ca",
+        "rev": "1e69be93f90631933f1b6cb823bc985c152d2575",
         "type": "github"
       },
       "original": {
@@ -782,11 +782,11 @@
     "nu-scripts": {
       "flake": false,
       "locked": {
-        "lastModified": 1797296579,
-        "narHash": "sha256-gyiC2fvCoKc4znGL4zShe1waT7vaavlS8nYDi1ZxOc0=",
+        "lastModified": 1797816269,
+        "narHash": "sha256-xe+CV+URpVE5qSu+3C/9lT3yr1wLidFc2Fh52ycgQt8=",
         "owner": "nushell",
         "repo": "nu_scripts",
-        "rev": "d5c983427780414217323fbb97919083c6879e59",
+        "rev": "bee74df1f63b6914d94d487688b2594c74c043cb",
         "type": "github"
       },
       "original": {
@@ -837,11 +837,11 @@
         "sms-commons": "sms-commons"
       },
       "locked": {
-        "lastModified": 1797622469,
-        "narHash": "sha256-PccD4/1MNBJqkMj0ZNnZgn6ZPTMzI7f/Q8BNvBAfASM=",
+        "lastModified": 1797896791,
+        "narHash": "sha256-RIrz8Xj/861xxlkC42hlcsDaIYMaULk3CYwhgOAKAqc=",
         "ref": "refs/heads/main",
-        "rev": "71df16dcd17367667f94f49f2aa0112629691878",
-        "revCount": 49,
+        "rev": "fbc5fe7a6699926056dc8fddbb53c4ec74ea3be7",
+        "revCount": 50,
         "type": "git",
         "url": "ssh://git@github.com/hazel-ocean/onesignal"
       },
@@ -1056,11 +1056,11 @@
     },
     "sms-commons": {
       "locked": {
-        "lastModified": 1797622446,
-        "narHash": "sha256-CesZgX3LpP0E11BZA8H2ox7lLxan74DXB0enH2iBv+w=",
+        "lastModified": 1797622788,
+        "narHash": "sha256-IIr8a1lX29qoQqLV64wCm7fXDFnDjrTRgBRMtw5XtgQ=",
         "ref": "refs/heads/main",
-        "rev": "b8972dfacaa40c62a39ff05e98087b203dafcde4",
-        "revCount": 10,
+        "rev": "65b0bf129494a4fd0b73e4558133a1c94746d2e4",
+        "revCount": 11,
         "type": "git",
         "url": "ssh://git@github.com/OneSignal/sms-commons"
       },
