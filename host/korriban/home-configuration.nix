@@ -17,7 +17,8 @@
   home.packages = with pkgs; [
     libreoffice
     obsidian
-    proton-vpn
+    # nixpkgs 4.22.0 fails pythonMetadataCheckPhase: no metadata under pname.
+    (proton-vpn.overrideAttrs { dontCheckPythonMetadata = true; })
     sidra
   ];
 
