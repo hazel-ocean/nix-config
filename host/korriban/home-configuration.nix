@@ -46,6 +46,9 @@
     };
   };
 
+  # Apps replace this file, and a leftover backup of it then blocks activation.
+  xdg.configFile."mimeapps.list".force = true;
+
   home.sessionVariables.BROWSER = "firefox";
   local.nushell.workspaceExtraDirs = [ "${config.home.homeDirectory}/.config/nix-config" ];
 
