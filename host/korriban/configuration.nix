@@ -23,8 +23,8 @@
 
   # Use latest kernel.
   boot.kernelPackages = pkgs.linuxPackages_latest;
-  # Clears 0x400 (DC_FRL_MASK), on by default since 7.4: suspected cause of no
-  # signal on the LG C4 at 4K120. 0x2 (multi-monitor mclk switch) is a default.
+  # Clears 0x400 (DC_FRL_MASK), on by default since 7.4: links to the LG C4 at
+  # 4K120 fail at random. 0x2 (multi-monitor mclk switch) is a default.
   boot.kernelParams = [ "amdgpu.dcfeaturemask=0x2" ];
 
   # Firmware
