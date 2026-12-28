@@ -443,11 +443,11 @@
     "moonlight-qt-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1798423892,
-        "narHash": "sha256-Ge6zY0zdg/U/zXOiF/dsO6aad+plT5PkgyIntg5WE1s=",
+        "lastModified": 1798426775,
+        "narHash": "sha256-eqsyD+HTfa9D1kHSSPthVx3VpCPElg/BAcNw4qyoHOY=",
         "ref": "master",
-        "rev": "2120b59c69e4131f3ebbf3f5419d7ee6d4deb013",
-        "revCount": 3687,
+        "rev": "0940406e6f5555f1c6c689df1b68fdd831197ea4",
+        "revCount": 3690,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/moonlight-stream/moonlight-qt.git"
@@ -765,11 +765,11 @@
     "nu-scripts": {
       "flake": false,
       "locked": {
-        "lastModified": 1798380659,
-        "narHash": "sha256-+dZ0ILCkhvGKJdKjsm9YUrsmgItHDdhzmzQPvS5w6n4=",
+        "lastModified": 1798425345,
+        "narHash": "sha256-COQm0qvZ4WkceO4WwO1nsIqAjzB/DygsyYmf0VFW3FY=",
         "owner": "nushell",
         "repo": "nu_scripts",
-        "rev": "c625ea8c08598154ed0e18d690acb41daee15428",
+        "rev": "383a19d2a7b17b5e8ff73e35ab1422bdfc539fb6",
         "type": "github"
       },
       "original": {
