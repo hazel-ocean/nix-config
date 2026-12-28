@@ -150,13 +150,13 @@
   # Two PipeWire instances cannot share an ALSA card; the greeter's loses the
   # race for the GPU HDMI PCM and leaves the session with only a null sink.
   systemd.user.services = {
-    pipewire.unitConfig.ConditionUser = "!plasmalogin";
-    pipewire-pulse.unitConfig.ConditionUser = "!plasmalogin";
-    wireplumber.unitConfig.ConditionUser = "!plasmalogin";
+    pipewire.unitConfig.ConditionUser = "hazel";
+    pipewire-pulse.unitConfig.ConditionUser = "hazel";
+    wireplumber.unitConfig.ConditionUser = "hazel";
   };
   systemd.user.sockets = {
-    pipewire.unitConfig.ConditionUser = "!plasmalogin";
-    pipewire-pulse.unitConfig.ConditionUser = "!plasmalogin";
+    pipewire.unitConfig.ConditionUser = "hazel";
+    pipewire-pulse.unitConfig.ConditionUser = "hazel";
   };
 
   # Enable touchpad support (enabled default in most desktopManager).
