@@ -11,7 +11,12 @@ with pkgs;
     delta
     git-crypt
     jujutsu
-    riffdiff
+    # Rust >= 1.100 moves the test binary, so this test cannot find testdata/.
+    (riffdiff.overrideAttrs (old: {
+      checkFlags = (old.checkFlags or [ ]) ++ [
+        "--skip=tests::test_testdata_examples"
+      ];
+    }))
     tuicr
   ];
 
