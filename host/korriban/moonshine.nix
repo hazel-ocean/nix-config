@@ -41,6 +41,8 @@ in
 
     settings = {
       name = config.networking.hostName;
+      # Moonlight cannot answer "ask".
+      stream.control.guest_join = "allow";
       application = [
         {
           title = "Steam";
