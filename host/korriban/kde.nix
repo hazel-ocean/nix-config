@@ -4,7 +4,7 @@
   imports = [ ./plasma ];
 
   services.desktopManager.plasma6.enable = true;
-  local.plasma.theme = "commonality-sol";
+  local.plasma.theme = null;
 
   services.displayManager.plasma-login-manager = {
     enable = true;
