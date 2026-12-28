@@ -41,6 +41,7 @@ in
 
     settings = {
       name = config.networking.hostName;
+      address = "::"; # dual-stack: also accepts IPv4
       # Moonlight cannot answer "ask".
       stream.control.guest_join = "allow";
       application = [
@@ -87,6 +88,7 @@ in
         "::1/128"
         "192.168.4.0/22"
         "100.64.0.0/10"
+        "fd7a:115c:a1e0::/48" # tailscale
       ];
     };
   };
