@@ -2,8 +2,6 @@
 { config, ... }:
 {
   programs.plasma = {
-    enable = true;
-
     # Only the shortcuts that differ from Plasma's defaults.
     shortcuts = {
       "com.mitchellh.ghostty"."SHIFT+CTRL+ALT+LOGO+t" = [ ];
