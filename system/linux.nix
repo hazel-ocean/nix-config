@@ -12,7 +12,6 @@
 
   # Bootloader
   boot.loader.systemd-boot.enable = true;
-  boot.loader.timeout = 20;
   boot.loader.efi.canTouchEfiVariables = true;
 
   # Networking
