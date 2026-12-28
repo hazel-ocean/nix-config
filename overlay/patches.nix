@@ -6,6 +6,11 @@ let
   inherit (prev) lib stdenv;
 in
 lib.optionalAttrs stdenv.hostPlatform.isDarwin {
+  # upstream: none filed; trycmd looks for the binary outside the target dir.
+  tokio-console = prev.tokio-console.overrideAttrs (old: {
+    checkFlags = (old.checkFlags or [ ]) ++ [ "--skip=cli_tests" ];
+  });
+
   pythonPackagesExtensions = prev.pythonPackagesExtensions ++ [
     (_pyfinal: pyprev: {
       # upstream: https://github.com/NixOS/nixpkgs/issues/320196
