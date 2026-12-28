@@ -833,6 +833,45 @@
         "url": "ssh://git@github.com/hazel-ocean/onesignal"
       }
     },
+    "plasma-manager": {
+      "inputs": {
+        "home-manager": [
+          "home-manager-nixos-unstable"
+        ],
+        "nixpkgs": [
+          "nixos-unstable"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797184887,
+        "narHash": "sha256-Z0iM55+w5aV4in4HWxaW59f2GmDpcpD6imwwUJmgbzg=",
+        "owner": "nix-community",
+        "repo": "plasma-manager",
+        "rev": "d6a5bbf2124e734318b295fc6ed482611bf210dc",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "plasma-manager",
+        "type": "github"
+      }
+    },
+    "plasma-themes": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798486647,
+        "narHash": "sha256-9Baf2/0B9Xap86Ei8ooMc2BQx0zbrgNwEYox7Kcsxn8=",
+        "ref": "refs/heads/main",
+        "rev": "dcb50a16479d8de576a8b516080689f07aabd83c",
+        "revCount": 1,
+        "type": "git",
+        "url": "ssh://git@github.com/hazel-ocean/plasma-themes"
+      },
+      "original": {
+        "type": "git",
+        "url": "ssh://git@github.com/hazel-ocean/plasma-themes"
+      }
+    },
     "pre-commit-hooks": {
       "inputs": {
         "flake-compat": "flake-compat_2",
@@ -948,6 +987,8 @@
         "nu-scripts": "nu-scripts",
         "obsidian-plugins": "obsidian-plugins",
         "onesignal-private": "onesignal-private",
+        "plasma-manager": "plasma-manager",
+        "plasma-themes": "plasma-themes",
         "room": "room",
         "sidra": "sidra"
       }

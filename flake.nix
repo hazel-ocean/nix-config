@@ -59,6 +59,16 @@
       url = "github:feschber/lan-mouse";
       inputs.nixpkgs.follows = "nixos-unstable";
     };
+    plasma-manager = {
+      url = "github:nix-community/plasma-manager";
+      inputs.nixpkgs.follows = "nixos-unstable";
+      inputs.home-manager.follows = "home-manager-nixos-unstable";
+    };
+    # Private: theme assets, some with no known license. Only korriban reads it.
+    plasma-themes = {
+      url = "git+ssh://git@github.com/hazel-ocean/plasma-themes";
+      flake = false;
+    };
     moonlight-qt-src = {
       url = "git+https://github.com/moonlight-stream/moonlight-qt.git?ref=master&submodules=1";
       flake = false;
