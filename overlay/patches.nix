@@ -11,6 +11,16 @@ lib.optionalAttrs stdenv.hostPlatform.isDarwin {
     checkFlags = (old.checkFlags or [ ]) ++ [ "--skip=cli_tests" ];
   });
 
+  # upstream: none filed; clang 23 rejects the vendored cairo in cairo-sys-rs.
+  wezterm = prev.wezterm.overrideAttrs (old: {
+    env = (old.env or { }) // {
+      NIX_CFLAGS_COMPILE = toString [
+        (old.env.NIX_CFLAGS_COMPILE or "")
+        "-Wno-error=incompatible-pointer-types"
+      ];
+    };
+  });
+
   pythonPackagesExtensions = prev.pythonPackagesExtensions ++ [
     (_pyfinal: pyprev: {
       # upstream: https://github.com/NixOS/nixpkgs/issues/320196
