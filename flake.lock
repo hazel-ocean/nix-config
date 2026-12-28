@@ -370,23 +370,6 @@
         "type": "github"
       }
     },
-    "libplacebo-src": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1785432076,
-        "narHash": "sha256-QKOhccWH1dA2SbzE/H155gPIG4y/hmgE8ycnpQ3yHkI=",
-        "owner": "haasn",
-        "repo": "libplacebo",
-        "rev": "4d82c6898551068d4ae6a6b5538efcddc2c7cf64",
-        "type": "github"
-      },
-      "original": {
-        "owner": "haasn",
-        "repo": "libplacebo",
-        "rev": "4d82c6898551068d4ae6a6b5538efcddc2c7cf64",
-        "type": "github"
-      }
-    },
     "mcp-servers": {
       "inputs": {
         "mcp-slack-src": "mcp-slack-src",
@@ -952,7 +935,6 @@
         "home-manager-master": "home-manager-master",
         "home-manager-nixos-unstable": "home-manager-nixos-unstable",
         "lan-mouse": "lan-mouse",
-        "libplacebo-src": "libplacebo-src",
         "mcp-servers": "mcp-servers",
         "mitos": "mitos",
         "moonlight-qt-src": "moonlight-qt-src",
