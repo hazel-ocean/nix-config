@@ -21,7 +21,7 @@ in
     home.packages = [ cfg.package ];
 
     # On darwin the menu bar app carries the daemon. Elsewhere it follows
-    # graphical-session.target, started by niri-session and by Plasma. A nested
+    # graphical-session.target, started by niri-session and by the desktop. A nested
     # niri (moonshine) runs bare niri, so it never starts a second daemon.
     systemd.user.services = lib.mkIf pkgs.stdenv.hostPlatform.isLinux {
       lan-mouse = {

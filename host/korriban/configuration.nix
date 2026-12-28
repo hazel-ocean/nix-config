@@ -13,6 +13,8 @@
     ./hardware-configuration.nix
     ../../system/common.nix
     ../../system/linux.nix
+    # The desktop. This module sets the desktop, its login manager and
+    # `defaultSession`, so another desktop is another import here.
     ./kde.nix
     ./moonshine.nix
     ./niri.nix
@@ -80,7 +82,7 @@
   #services.blueman.enable = true;
 
   # AirPlay receiver (shairport-sync) runs as a user service via home-manager
-  # so it can access the user's PipeWire session and follow KDE audio routing.
+  # so it can access the user's PipeWire session and follow its audio routing.
   # We just need the firewall ports open and the package available.
 
   networking.hostName = "korriban"; # Define your hostname.
@@ -111,15 +113,6 @@
   services.xserver.enable = false;
   # services.xserver.videoDrivers
   programs.xwayland.enable = true;
-  # Plasma lives in ./kde.nix; niri (moonshine-streamed only) + noctalia-shell
-  # in ./niri.nix and ./home-niri.nix.
-
-  # services.displayManager.gdm.enable = true;
-  # services.desktopManager.gnome.enable = true;
-
-  # Enable the Cosmic Desktop Environment
-  # services.displayManager.cosmic-greeter.enable = true;
-  # services.desktopManager.cosmic.enable = true;
 
   fonts.enableDefaultPackages = true;
   fonts.packages = import ../../system/font-packages.nix { inherit pkgs; };
@@ -199,7 +192,6 @@
   # };
   programs.chromium = {
     enable = true;
-    enablePlasmaBrowserIntegration = true;
     extensions = [
       "aeblfdkhhhdcdjpifhhbdiojplfjncoa" # 1Password
       "gcbommkclmclpchllfjekcdonpmejbdp" # https everywhere
