@@ -36,11 +36,15 @@
       # Plasma rewrites the key at its next login.
       pre_command = [
         [
-          "${pkgs.gnused}/bin/sed"
-          "-i"
-          "/^gtk-xft-dpi=/d"
-          "/home/hazel/.config/gtk-3.0/settings.ini"
-          "/home/hazel/.config/gtk-4.0/settings.ini"
+          "${pkgs.bash}/bin/bash"
+          "-c"
+          ''
+            for file in /home/hazel/.config/gtk-{3,4}.0/settings.ini; do
+              if [ -e "$file" ]; then
+                ${pkgs.gnused}/bin/sed -i '/^gtk-xft-dpi=/d' "$file"
+              fi
+            done
+          ''
         ]
       ];
       stdout = "journal";
