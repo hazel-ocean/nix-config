@@ -51,6 +51,7 @@ in
 
     taps = [
       # "frankea/whisky"
+      "ramazankara/tap" # nightjar
     ];
 
     masApps = {
@@ -100,6 +101,7 @@ in
       # "musescore"
       "monocle-app"
       # "moonlight" # built from source via moonlight-qt-latest instead
+      "ramazankara/tap/nightjar"
       # "nvidia-geforce-now"
       "obsidian"
       "orion"

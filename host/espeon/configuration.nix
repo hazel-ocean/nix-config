@@ -45,7 +45,9 @@ in
       ];
     };
 
-    taps = [ ];
+    taps = [
+      "ramazankara/tap" # nightjar
+    ];
 
     masApps = {
       "1Password for Safari" = 1569813296;
@@ -102,6 +104,7 @@ in
       "mimestream"
       "miro"
       "monocle-app"
+      "ramazankara/tap/nightjar"
       "orion"
       "obsidian"
       "qlmarkdown"
