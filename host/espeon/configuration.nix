@@ -92,7 +92,6 @@ in
       "bitwarden"
       "brave-browser"
       "chatgpt"
-      "claude"
       "docker-desktop"
       "ghostty"
       "google-drive"

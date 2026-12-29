@@ -86,7 +86,6 @@ in
       "brave-browser"
       "calibre"
       "chatgpt"
-      "claude"
       "discord"
       "drawio"
       "firefox"
