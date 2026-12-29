@@ -57,7 +57,7 @@ How I write, in every medium, with no exceptions and no per-surface carve-outs. 
 - **beads** (`bd`) tracks engineering work: the task breakdown, the dependency
   graph, and decision records. Both Claude and Codex read it.
 - **Things.app** holds my personal life and the triage inbox. MCP server:
-  `mcp-things`.
+  `things`, built into Things.
 - "Task list", "todos" and "my tasks" mean beads when the subject is
   engineering work, and Things otherwise.
 

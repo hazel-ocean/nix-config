@@ -1,10 +1,9 @@
-{ pkgs, ... }:
+{ ... }:
 {
-  home.packages = [ pkgs.mcp-things ];
-
+  # Ships inside Things.app (3.26+).
   programs.claude-code.mcpServers.things = {
     type = "stdio";
-    command = "${pkgs.mcp-things}/bin/mcp-things";
-    args = [ ];
+    command = "/Applications/Things3.app/Contents/MacOS/thingscli";
+    args = [ "mcp" ];
   };
 }

@@ -6,7 +6,6 @@ This directory contains Nix packages for [Model Context Protocol (MCP)](https://
 
 | Package | Command | Description |
 |---------|---------|-------------|
-| `mcp-things` | `mcp-things` | Interact with Things 3 task manager |
 | `mcp-obsidian` | `mcp-obsidian` | Read/write access to Obsidian vaults |
 | `mcp-slack` | `mcp-slack` | Interact with Slack workspaces (messages, channels, search) |
 
@@ -18,7 +17,6 @@ All MCP servers are automatically available via the `mcp-servers` overlay. Add t
 { pkgs, ... }:
 {
   home.packages = with pkgs; [
-    mcp-things
     mcp-obsidian
     mcp-slack
   ];
@@ -40,10 +38,6 @@ Edit `~/Library/Application Support/Claude/claude_desktop_config.json`:
 ```json
 {
   "mcpServers": {
-    "things": {
-      "command": "/etc/profiles/per-user/$USER/bin/mcp-things",
-      "args": []
-    },
     "obsidian": {
       "command": "/etc/profiles/per-user/$USER/bin/mcp-obsidian",
       "args": ["/path/to/your/vault"]
@@ -55,9 +49,6 @@ Edit `~/Library/Application Support/Claude/claude_desktop_config.json`:
 ### Claude Code
 
 ```bash
-# Things
-claude mcp add-json things --scope user '{"type":"stdio","command":"/etc/profiles/per-user/$USER/bin/mcp-things","args":[]}'
-
 # Obsidian
 claude mcp add-json obsidian --scope user '{"type":"stdio","command":"/etc/profiles/per-user/$USER/bin/mcp-obsidian","args":["/path/to/your/vault"]}'
 
@@ -66,17 +57,6 @@ claude mcp add-json slack --scope user '{"type":"stdio","command":"/bin/sh","arg
 ```
 
 ## Server-Specific Setup
-
-### mcp-things
-
-**Prerequisites:**
-- Things 3 must be installed and opened at least once
-- Enable Things URLs: **Things → Settings → General → Enable Things URLs**
-
-**Example prompts:**
-- "What's in my Things inbox?"
-- "Create a todo to pack for my vacation next week"
-- "Show me tasks that haven't been modified in over a month"
 
 ### mcp-obsidian
 
@@ -120,8 +100,7 @@ The tokens are read from `~/.config/mcp-slack/` at server startup and passed via
    ```nix
    { pkgs }:
    {
-     mcp-things = pkgs.callPackage ./things.nix { };
-     mcp-obsidian = pkgs.callPackage ./obsidian.nix { };
+      mcp-obsidian = pkgs.callPackage ./obsidian.nix { };
      mcp-newserver = pkgs.callPackage ./newserver.nix { };
    }
    ```
@@ -149,8 +128,6 @@ tail -f ~/Library/Logs/Claude/mcp*.log
 ### Test a server manually
 
 ```bash
-mcp-things
-# or
 mcp-obsidian /path/to/vault
 ```
 
@@ -168,8 +145,7 @@ The server should start and wait for MCP protocol input. Press `Ctrl+C` to exit.
 packages/mcp-servers/
 ├── default.nix      # Exports all servers as an attribute set
 ├── README.md        # This file
-├── obsidian.nix     # mcp-obsidian package (Node.js/npm)
-└── things.nix       # mcp-things package (Python/uv)
+└── obsidian.nix     # mcp-obsidian package (Node.js/npm)
 ```
 
 The overlay at `overlay/mcp-servers.nix` makes all packages available as `pkgs.mcp-<name>`.
@@ -177,6 +153,5 @@ The overlay at `overlay/mcp-servers.nix` makes all packages available as `pkgs.m
 ## References
 
 - [Model Context Protocol](https://modelcontextprotocol.io/)
-- [things-mcp](https://github.com/hald/things-mcp)
 - [mcp-obsidian](https://github.com/bitbonsai/mcp-obsidian)
 - [slack-mcp-server](https://github.com/korotovsky/slack-mcp-server)

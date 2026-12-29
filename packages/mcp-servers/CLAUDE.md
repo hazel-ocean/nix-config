@@ -19,8 +19,7 @@ packages/mcp-servers/
 ├── CLAUDE.md        # This file
 ├── README.md        # User-facing documentation
 ├── default.nix      # Deprecated - see flake.nix
-├── obsidian.nix     # Package definitions (receive `src` as parameter)
-└── things.nix
+└── obsidian.nix     # Package definitions (receive `src` as parameter)
 ```
 
 ## Naming Conventions
