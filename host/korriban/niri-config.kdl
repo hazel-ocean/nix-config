@@ -16,7 +16,7 @@ environment {
 
 // Nested backend only; the DRM session uses HDMI-A-1 below.
 output "winit" {
-    scale 1.30
+    scale 2
 }
 
 output "HDMI-A-1" {
