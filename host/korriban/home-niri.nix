@@ -13,6 +13,10 @@
       ~/.config/niri/config.kdl
   '';
 
+  # The host session runs its own copy.
+  systemd.user.services.lan-mouse.Unit.ConditionEnvironment =
+    "!MOONSHINE_CLIENT_WIDTH";
+
   # systemd.enable left off; niri-config.kdl spawns it directly instead.
   programs.noctalia = {
     enable = true;

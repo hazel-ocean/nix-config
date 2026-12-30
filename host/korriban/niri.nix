@@ -26,13 +26,28 @@
     pkgs.gnome-themes-extra # Adwaita-dark for GTK3
   ];
 
+  # The portal needs graphical-session.target, which refuses a manual start.
+  # niri-config.kdl starts this one in the stream.
+  systemd.user.targets.niri-nested = {
+    description = "Nested niri session";
+    bindsTo = [ "graphical-session.target" ];
+    unitConfig.ConditionEnvironment = "MOONSHINE_CLIENT_WIDTH";
+  };
+
+  # The host session runs its own copy.
+  systemd.user.services.kunifiedpush-distributor = {
+    overrideStrategy = "asDropin";
+    enableDefaultPath = false; # keep the unit's own PATH
+    unitConfig.ConditionEnvironment = "!MOONSHINE_CLIENT_WIDTH";
+  };
+
   services.moonshine.settings.application = [
     {
       title = "Niri Desktop";
       # niri-session forces --session (DRM backend); bare niri nests instead.
       command = [ "${config.programs.niri.package}/bin/niri" ];
-      # Plasma writes gtk-xft-dpi as 96 x its 2.35 scale, and GTK has no
-      # portal here to override it, so fonts scale again on top of niri's.
+      # Plasma writes gtk-xft-dpi as 96 x its 2.35 scale, so fonts scale
+      # again on top of niri's.
       # Plasma rewrites the key at its next login.
       pre_command = [
         [

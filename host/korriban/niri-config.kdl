@@ -2,6 +2,8 @@
 // Serves both backends: the DRM login session and the nested moonshine one.
 // "Mod" follows the backend: Super on DRM, Alt when nested.
 
+// Bare niri does not set up systemd as niri-session does, and the portal needs it.
+spawn-at-startup "sh" "-c" "[ -z \"$MOONSHINE_CLIENT_WIDTH\" ] || { XDG_CURRENT_DESKTOP=niri systemctl --user import-environment WAYLAND_DISPLAY DISPLAY XDG_CURRENT_DESKTOP && systemctl --user start niri-nested.target; }"
 spawn-at-startup "noctalia"
 spawn-at-startup "nu" "--no-config-file" "-c" "use /home/hazel/.config/nix-config/programs/nushell/overlays/system/korriban.nu *; brightness warm-cache"
 
