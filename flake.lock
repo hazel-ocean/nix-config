@@ -709,36 +709,6 @@
         "type": "github"
       }
     },
-    "obsidian-agent-client-src": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1794758072,
-        "narHash": "sha256-EkH2aD4OQP/oaMQbPIDf407kY/0WBt/pxo8xw8SkLC8=",
-        "owner": "RAIT-09",
-        "repo": "obsidian-agent-client",
-        "rev": "ba8b2e0cc069f0f3187f94ab9aa73d7ab0d08968",
-        "type": "github"
-      },
-      "original": {
-        "owner": "RAIT-09",
-        "repo": "obsidian-agent-client",
-        "type": "github"
-      }
-    },
-    "obsidian-plugins": {
-      "inputs": {
-        "obsidian-agent-client-src": "obsidian-agent-client-src"
-      },
-      "locked": {
-        "path": "./packages/obsidian-plugins",
-        "type": "path"
-      },
-      "original": {
-        "path": "./packages/obsidian-plugins",
-        "type": "path"
-      },
-      "parent": []
-    },
     "onesignal-private": {
       "inputs": {
         "agent-skills": "agent-skills",
@@ -872,7 +842,6 @@
         "nixpkgs-unstable": "nixpkgs-unstable",
         "nu-autoload": "nu-autoload",
         "nu-scripts": "nu-scripts",
-        "obsidian-plugins": "obsidian-plugins",
         "onesignal-private": "onesignal-private",
         "plasma-manager": "plasma-manager",
         "plasma-themes": "plasma-themes",

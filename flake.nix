@@ -21,7 +21,6 @@
     helix.url = "github:helix-editor/helix";
     mitos.url = "github:mitos-editor/mitos";
     mcp-servers.url = "path:./packages/mcp-servers";
-    obsidian-plugins.url = "path:./packages/obsidian-plugins";
     nu-scripts = {
       url = "github:nushell/nu_scripts";
       flake = false;
@@ -88,7 +87,6 @@
       room,
       helix,
       mcp-servers,
-      obsidian-plugins,
       ...
     }:
     let
@@ -106,7 +104,6 @@
           lan-mouse = inputs.lan-mouse.packages.${prev.stdenv.hostPlatform.system}.default;
         })
         mcp-servers.overlays.default
-        obsidian-plugins.overlays.default
         (import ./overlay/patches.nix)
         (import ./overlay/vimPlugins.nix)
         (import ./overlay/moonlight-qt.nix {
