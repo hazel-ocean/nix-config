@@ -178,8 +178,9 @@
       "jellyfin"
     ];
     openssh.authorizedKeys.keyFiles = [
-      ../pigeon/ssh/id_ed25519.pub
       ../espeon/ssh/id_ed25519.pub
+      ../korriban/ssh/id_ed25519.pub
+      ../pigeon/ssh/id_ed25519.pub
     ];
   };
 

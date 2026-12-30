@@ -35,6 +35,7 @@ in
     openssh.authorizedKeys.keyFiles = [
       ../espeon/ssh/id_ed25519.pub
       ../korriban/ssh/id_ed25519.pub
+      ../pigeon/ssh/id_ed25519.pub
     ];
   };
 
