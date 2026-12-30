@@ -37,3 +37,10 @@ lib.optionalAttrs stdenv.hostPlatform.isDarwin {
     })
   ];
 }
+// lib.optionalAttrs stdenv.hostPlatform.isLinux {
+  # upstream: https://github.com/feschber/lan-mouse/pull/515
+  # Rebased onto main. Without it, Plasma asks for input capture at every login.
+  lan-mouse = prev.lan-mouse.overrideAttrs (old: {
+    patches = (old.patches or [ ]) ++ [ ./lan-mouse-persist-capture.patch ];
+  });
+}
