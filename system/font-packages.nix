@@ -10,4 +10,12 @@ in
   victor-mono
 ])
 # nerd-fonts also carries override/overrideDerivation/recurseForDerivations.
-++ filter isDerivation (attrValues pkgs.nerd-fonts)
+# The two names are aliases of renamed fonts, and each one prints a warning.
+++ filter isDerivation (
+  attrValues (
+    removeAttrs pkgs.nerd-fonts [
+      "monaspace"
+      "open-dyslexic"
+    ]
+  )
+)
