@@ -459,26 +459,6 @@
         "type": "github"
       }
     },
-    "niri": {
-      "inputs": {
-        "nixpkgs": [
-          "nixos-unstable"
-        ]
-      },
-      "locked": {
-        "lastModified": 1798539091,
-        "narHash": "sha256-wEZbbqNJKD1faBXwjys5UPa6My0rahSmk6VC/nAy2A0=",
-        "owner": "niri-wm",
-        "repo": "niri",
-        "rev": "916ab0abcf2f5cb1021fd9c8e10689c01908aa54",
-        "type": "github"
-      },
-      "original": {
-        "owner": "niri-wm",
-        "repo": "niri",
-        "type": "github"
-      }
-    },
     "nix": {
       "inputs": {
         "bdwgc": "bdwgc",
@@ -835,7 +815,6 @@
         "mitos": "mitos",
         "moonlight-qt-src": "moonlight-qt-src",
         "moonshine": "moonshine",
-        "niri": "niri",
         "nix-darwin": "nix-darwin",
         "nixos-stable": "nixos-stable",
         "nixos-unstable": "nixos-unstable",

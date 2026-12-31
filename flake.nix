@@ -41,11 +41,6 @@
       url = "github:hgaiser/moonshine";
       inputs.nixpkgs.follows = "nixos-unstable";
     };
-    # Upstream main, for the nested host cursor fix. See host/korriban/niri.nix.
-    niri = {
-      url = "github:niri-wm/niri";
-      inputs.nixpkgs.follows = "nixos-unstable";
-    };
     # Upstream tags a release before CI commits its hashes, so a tag never builds.
     # Pin the "update hashes" commit of the latest release.
     sidra = {
