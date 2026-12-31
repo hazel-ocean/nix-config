@@ -222,6 +222,8 @@
       name = "gamescope-client-size";
       paths = [
         (pkgs.writeShellScriptBin "gamescope" ''
+          # Moonshine swaps gamescope's WSI layer for its own, which fails inside gamescope.
+          unset DISABLE_GAMESCOPE_WSI ENABLE_FERRISCOPE_WSI
           exec ${pkgs.gamescope}/bin/gamescope \
             -W "''${MOONSHINE_CLIENT_WIDTH:-3840}" \
             -H "''${MOONSHINE_CLIENT_HEIGHT:-2160}" \
