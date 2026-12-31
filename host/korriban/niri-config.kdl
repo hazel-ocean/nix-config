@@ -18,7 +18,7 @@ environment {
 
 // Nested backend only; the DRM session uses HDMI-A-1 below.
 output "winit" {
-    scale 2
+    scale 2.2
 }
 
 output "HDMI-A-1" {
@@ -52,7 +52,7 @@ layout {
 }
 
 window-rule {
-    geometry-corner-radius 4
+    geometry-corner-radius 10
     clip-to-geometry true
 }
 
