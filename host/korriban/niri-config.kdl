@@ -1,6 +1,6 @@
 // Symlinked in (see ../home-niri.nix), not store-built, so edits hot-reload.
 // Serves both backends: the DRM login session and the nested moonshine one.
-// "Mod" follows the backend: Super on DRM, Alt when nested.
+// "Mod" is Super on both backends. Nested niri defaults to Alt.
 
 // Bare niri does not set up systemd as niri-session does, and the portal needs it.
 spawn-at-startup "sh" "-c" "[ -z \"$MOONSHINE_CLIENT_WIDTH\" ] || { XDG_CURRENT_DESKTOP=niri systemctl --user import-environment WAYLAND_DISPLAY DISPLAY XDG_CURRENT_DESKTOP && systemctl --user start niri-nested.target; }"
@@ -30,6 +30,8 @@ input {
     keyboard {
         numlock
     }
+
+    mod-key-nested "Super"
 }
 
 layout {
