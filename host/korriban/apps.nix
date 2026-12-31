@@ -106,6 +106,18 @@
     # Apps replace this file, and a leftover backup of it then blocks activation.
     xdg.configFile."mimeapps.list".force = true;
 
+    # The packaged entry has OnlyShowIn=GNOME, which hides it elsewhere.
+    xdg.desktopEntries."org.gnome.tweaks" = {
+      name = "Tweaks";
+      exec = "gnome-tweaks";
+      icon = "org.gnome.tweaks";
+      categories = [
+        "GNOME"
+        "GTK"
+        "Settings"
+      ];
+    };
+
     home.sessionVariables.BROWSER = "firefox";
   };
 }
