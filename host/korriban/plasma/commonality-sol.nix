@@ -13,7 +13,7 @@ let
 
   favorites = map (app: "applications:${app}.desktop") [
     "systemsettings"
-    "org.kde.dolphin"
+    "org.gnome.Nautilus"
     "org.jellyfin.JellyfinDesktop"
     "firefox"
     "com.vysp3r.ProtonPlus"
@@ -21,7 +21,6 @@ let
     "com.heroicgameslauncher.hgl"
     "com.usebottles.bottles"
     "de.feschber.LanMouse"
-    "org.kde.kontact"
   ];
   # What Plasma pins on a fresh account.
   unwantedFavorites = [
@@ -110,7 +109,7 @@ in
               config.General = {
                 fill = false;
                 highlightWindows = true;
-                launchers = [ "applications:org.kde.dolphin.desktop" ];
+                launchers = [ "applications:org.gnome.Nautilus.desktop" ];
                 onlyGroupWhenFull = false;
                 taskMaxWidth = "Narrow";
               };

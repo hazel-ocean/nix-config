@@ -18,12 +18,19 @@
 
   programs.chromium.enablePlasmaBrowserIntegration = true;
 
-  environment.systemPackages = with pkgs.kdePackages; [
-    discover
-    kcalc
-    ksystemlog
-    sddm-kcm
-    isoimagewriter
-    partitionmanager
+  # The apps come from ./apps.nix.
+  programs.kde-pim.enable = false;
+  environment.plasma6.excludePackages = with pkgs.kdePackages; [
+    ark
+    baloo-widgets
+    dolphin
+    dolphin-plugins
+    elisa
+    gwenview
+    kate
+    konsole
+    ktexteditor
+    okular
+    qrca
   ];
 }
