@@ -217,14 +217,22 @@
 
   programs.gamescope = {
     enable = true;
+    # A script, because the module expands variables in args at build time.
+    package = pkgs.symlinkJoin {
+      name = "gamescope-client-size";
+      paths = [
+        (pkgs.writeShellScriptBin "gamescope" ''
+          exec ${pkgs.gamescope}/bin/gamescope \
+            -W "''${MOONSHINE_CLIENT_WIDTH:-3840}" \
+            -H "''${MOONSHINE_CLIENT_HEIGHT:-2160}" \
+            -r "''${MOONSHINE_CLIENT_FRAMERATE:-120}" \
+            "$@"
+        '')
+        pkgs.gamescope
+      ];
+    };
     args = [
       "--fullscreen"
-      "-W"
-      "3840"
-      "-H"
-      "2160"
-      "-r"
-      "120"
       "--hdr-enabled"
       "--force-grab-cursor"
     ];
