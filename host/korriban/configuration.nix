@@ -13,6 +13,7 @@
     ./hardware-configuration.nix
     ../../system/common.nix
     ../../system/linux.nix
+    ./apps.nix
     # The desktop. This module sets the desktop, its login manager and
     # `defaultSession`, so another desktop is another import here.
     ./kde.nix
@@ -125,9 +126,6 @@
 
   # Enable CUPS to print documents.
   services.printing.enable = true;
-
-  # nautilus needs gvfs for trash, mounts and network shares.
-  services.gvfs.enable = true;
 
   # Enable sound with pipewire.
   services.pulseaudio.enable = false;
@@ -290,38 +288,12 @@
   # List packages installed in system profile. To search, run:
   # $ nix search wget
   environment.systemPackages = with pkgs; [
-    brave
-    firefox
-    google-chrome
     helix
-    lapce
-    # noctalia-git
-    vlc
-    zed-editor
     zellij
     yazi
     entr
 
-    dconf-editor
-    gnome-tweaks
     gnome-remote-desktop
-    ghostty
-
-    # Both installed to compare; drop the loser.
-    mission-center
-    resources
-
-    nautilus
-    loupe
-    showtime
-    file-roller
-    baobab
-    gnome-text-editor
-    gnome-disk-utility
-
-    warp
-    gnome-decoder
-    audio-sharing
 
     wayland-utils
     wl-clipboard
@@ -335,24 +307,10 @@
 
     jellyfin
     jellyfin-ffmpeg
-    jellyfin-desktop
     jellyfin-web
 
     protonup-ng
-    protonplus
     gamescope-wsi
-    mangojuice
-    (heroic.override {
-      extraPkgs =
-        pkgs: with pkgs; [
-          gamescope
-          gamemode
-        ];
-    })
-    bottles
-
-    vesktop
-    discord-canary
 
     jq
     pulseaudio

@@ -11,7 +11,6 @@
   # System-wide, not home.packages: niri runs under moonshine's service PATH.
   environment.systemPackages = [
     pkgs.xwayland-satellite
-    pkgs.gnome-font-viewer
     pkgs.gnome-themes-extra # Adwaita-dark for GTK3
   ];
 
