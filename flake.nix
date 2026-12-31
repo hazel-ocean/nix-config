@@ -96,7 +96,15 @@
           nu-scripts = inputs.nu-scripts;
           clawd-back = inputs.clawd-back.packages.${prev.stdenv.hostPlatform.system}.default;
           sidra = inputs.sidra.packages.${prev.stdenv.hostPlatform.system}.default;
-          lan-mouse = inputs.lan-mouse.packages.${prev.stdenv.hostPlatform.system}.default;
+          lan-mouse =
+            prev.lib.warnIf (prev.lib.versionAtLeast prev.lan-mouse.version "0.12.0")
+              ''
+                nixpkgs has lan-mouse ${prev.lan-mouse.version}, which includes
+                feschber/lan-mouse#498. When every host has it, remove the
+                lan-mouse flake input and its overlay line from flake.nix. Check
+                that overlay/lan-mouse-persist-capture.patch still applies.
+              ''
+              inputs.lan-mouse.packages.${prev.stdenv.hostPlatform.system}.default;
         })
         mcp-servers.overlays.default
         (import ./overlay/patches.nix)
