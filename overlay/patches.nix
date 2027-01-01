@@ -43,4 +43,20 @@ lib.optionalAttrs stdenv.hostPlatform.isDarwin {
   lan-mouse = prev.lan-mouse.overrideAttrs (old: {
     patches = (old.patches or [ ]) ++ [ ./lan-mouse-persist-capture.patch ];
   });
+
+  # upstream: delete when nixpkgs has xdg-desktop-portal 1.22.2.
+  # 1.22.1 crashes when lan-mouse starts under GNOME.
+  xdg-desktop-portal =
+    if lib.versionOlder prev.xdg-desktop-portal.version "1.22.2" then
+      prev.xdg-desktop-portal.overrideAttrs {
+        version = "1.22.2";
+        src = prev.fetchFromGitHub {
+          owner = "flatpak";
+          repo = "xdg-desktop-portal";
+          tag = "1.22.2";
+          hash = "sha256-F8hBQMn9p9qUhlL77tjmkTjx7zGUE5Oc3M1PIFnb1x8=";
+        };
+      }
+    else
+      prev.xdg-desktop-portal;
 }
