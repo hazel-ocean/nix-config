@@ -10,7 +10,7 @@ in
     # Defaults, so pins and extensions changed in the shell persist.
     favoriteAppsOverride = ''
       [org.gnome.shell]
-      favorite-apps=[ 'org.gnome.Nautilus.desktop', 'firefox.desktop', 'steam.desktop', 'sidra.desktop', 'com.mitchellh.ghostty.desktop' ]
+      favorite-apps=[ 'org.gnome.Nautilus.desktop', 'firefox.desktop', 'com.mitchellh.ghostty.desktop' ]
     '';
     extraGSettingsOverrides = ''
       [org.gnome.shell]
