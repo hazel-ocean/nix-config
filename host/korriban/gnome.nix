@@ -5,6 +5,8 @@ let
   tray = pkgs.gnomeExtensions.appindicator;
 in
 {
+  imports = [ ./gnome-stream.nix ];
+
   services.desktopManager.gnome = {
     enable = true;
     # Defaults, so pins and extensions changed in the shell persist.
