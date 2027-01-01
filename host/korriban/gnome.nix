@@ -1,4 +1,4 @@
-# GNOME as the physical session. Niri streams over it, see ./niri.nix.
+# GNOME as the physical session. ./gnome-stream.nix and ./niri.nix stream beside it.
 { pkgs, ... }:
 let
   # GNOME has no tray of its own.

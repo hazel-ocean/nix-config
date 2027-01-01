@@ -17,6 +17,7 @@
     # The desktop. This module sets the desktop, its login manager and
     # `defaultSession`, so another desktop is another import here.
     ./gnome.nix
+    ./gnome-stream.nix
     ./moonshine.nix
     ./niri.nix
     ./wifi-ap.nix
