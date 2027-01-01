@@ -185,6 +185,8 @@ let
         };
         zl = "zellij list-sessions";
 
+        hx = "ms";
+
         fg = "job unfreeze";
 
         fe = "yazi";
