@@ -1,5 +1,5 @@
 diff --git a/input-capture/src/libei.rs b/input-capture/src/libei.rs
-index 09d2de8..63d8b35 100644
+index 3f8d4ab..dc6057b 100644
 --- a/input-capture/src/libei.rs
 +++ b/input-capture/src/libei.rs
 @@ -1,9 +1,9 @@
@@ -9,8 +9,8 @@ index 09d2de8..63d8b35 100644
 +        PersistMode, Session,
          input_capture::{
              Activated, ActivatedBarrier, Barrier, BarrierID, Capabilities, CreateSessionOptions,
--            InputCapture, Region, ReleaseOptions, Zones,
-+            InputCapture, Region, ReleaseOptions, StartOptions, Zones,
+-            Deactivated, InputCapture, Region, ReleaseOptions, Zones,
++            Deactivated, InputCapture, Region, ReleaseOptions, StartOptions, Zones,
          },
      },
      enumflags2::BitFlags,
