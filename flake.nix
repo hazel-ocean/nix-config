@@ -47,8 +47,8 @@
       url = "github:wimpysworld/sidra/9f56d7479b3641219a3becca68e0440be66f93f9";
       inputs.nixpkgs.follows = "nixos-unstable";
     };
-    # Upstream main, for macOS natural scrolling (feschber/lan-mouse#498). Both
-    # peers need it, since it changes the sign a macOS sender puts on the wire.
+    # Upstream main, for capture and reconnect fixes that are not in 0.12.0.
+    # Update both peers together, since main changes the wire protocol.
     lan-mouse = {
       url = "github:feschber/lan-mouse";
       inputs.nixpkgs.follows = "nixos-unstable";
@@ -97,10 +97,10 @@
           clawd-back = inputs.clawd-back.packages.${prev.stdenv.hostPlatform.system}.default;
           sidra = inputs.sidra.packages.${prev.stdenv.hostPlatform.system}.default;
           lan-mouse =
-            prev.lib.warnIf (prev.lib.versionAtLeast prev.lan-mouse.version "0.12.0")
+            prev.lib.warnIf (prev.lib.versionOlder "0.12.0" prev.lan-mouse.version)
               ''
-                nixpkgs has lan-mouse ${prev.lan-mouse.version}, which includes
-                feschber/lan-mouse#498. When every host has it, remove the
+                nixpkgs has lan-mouse ${prev.lan-mouse.version}, which is newer
+                than 0.12.0. When every host has it, remove the
                 lan-mouse flake input and its overlay line from flake.nix. Check
                 that overlay/lan-mouse-persist-capture.patch still applies.
               ''
